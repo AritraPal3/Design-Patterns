@@ -1,0 +1,18 @@
+E:\PROJ\Testing Design Patterns\bin\Debug\net9.0\Testing Design Patterns.exe
+E:\PROJ\Testing Design Patterns\bin\Debug\net9.0\Testing Design Patterns.deps.json
+E:\PROJ\Testing Design Patterns\bin\Debug\net9.0\Testing Design Patterns.runtimeconfig.json
+E:\PROJ\Testing Design Patterns\bin\Debug\net9.0\Testing Design Patterns.dll
+E:\PROJ\Testing Design Patterns\bin\Debug\net9.0\Testing Design Patterns.pdb
+E:\PROJ\Testing Design Patterns\bin\Debug\net9.0\Design Patterns.dll
+E:\PROJ\Testing Design Patterns\bin\Debug\net9.0\Design Patterns.pdb
+E:\PROJ\Testing Design Patterns\obj\Debug\net9.0\Testing Design Patterns.csproj.AssemblyReference.cache
+E:\PROJ\Testing Design Patterns\obj\Debug\net9.0\Testing Design Patterns.GeneratedMSBuildEditorConfig.editorconfig
+E:\PROJ\Testing Design Patterns\obj\Debug\net9.0\Testing Design Patterns.AssemblyInfoInputs.cache
+E:\PROJ\Testing Design Patterns\obj\Debug\net9.0\Testing Design Patterns.AssemblyInfo.cs
+E:\PROJ\Testing Design Patterns\obj\Debug\net9.0\Testing Design Patterns.csproj.CoreCompileInputs.cache
+E:\PROJ\Testing Design Patterns\obj\Debug\net9.0\Testing .F75123F4.Up2Date
+E:\PROJ\Testing Design Patterns\obj\Debug\net9.0\Testing Design Patterns.dll
+E:\PROJ\Testing Design Patterns\obj\Debug\net9.0\refint\Testing Design Patterns.dll
+E:\PROJ\Testing Design Patterns\obj\Debug\net9.0\Testing Design Patterns.pdb
+E:\PROJ\Testing Design Patterns\obj\Debug\net9.0\Testing Design Patterns.genruntimeconfig.cache
+E:\PROJ\Testing Design Patterns\obj\Debug\net9.0\ref\Testing Design Patterns.dll

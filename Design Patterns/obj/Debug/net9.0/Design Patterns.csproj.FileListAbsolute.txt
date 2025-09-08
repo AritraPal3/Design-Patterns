@@ -1,0 +1,11 @@
+E:\PROJ\Design Patterns\bin\Debug\net9.0\Design Patterns.deps.json
+E:\PROJ\Design Patterns\bin\Debug\net9.0\Design Patterns.dll
+E:\PROJ\Design Patterns\bin\Debug\net9.0\Design Patterns.pdb
+E:\PROJ\Design Patterns\obj\Debug\net9.0\Design Patterns.GeneratedMSBuildEditorConfig.editorconfig
+E:\PROJ\Design Patterns\obj\Debug\net9.0\Design Patterns.AssemblyInfoInputs.cache
+E:\PROJ\Design Patterns\obj\Debug\net9.0\Design Patterns.AssemblyInfo.cs
+E:\PROJ\Design Patterns\obj\Debug\net9.0\Design Patterns.csproj.CoreCompileInputs.cache
+E:\PROJ\Design Patterns\obj\Debug\net9.0\Design Patterns.dll
+E:\PROJ\Design Patterns\obj\Debug\net9.0\refint\Design Patterns.dll
+E:\PROJ\Design Patterns\obj\Debug\net9.0\Design Patterns.pdb
+E:\PROJ\Design Patterns\obj\Debug\net9.0\ref\Design Patterns.dll
